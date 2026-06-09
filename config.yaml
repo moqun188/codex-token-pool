@@ -1,0 +1,20 @@
+# Codex Token Pool 配置文件
+
+# token JSON 文件目录 (支持 codex_tokens/ 子目录结构)
+token_dir: ./codex_tokens
+
+# API 网关监听端口
+port: 9800
+
+# 上游代理 (梯子地址)
+# proxy: http://127.0.0.1:7897
+proxy: ""
+
+# OpenAI API 地址 (留空使用默认)
+# upstream_url: https://api.openai.com
+
+# 健康检查间隔 (秒)
+health_interval: 300
+
+# 请求重试次数
+max_retries: 3

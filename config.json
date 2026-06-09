@@ -1,0 +1,7 @@
+{
+  "token_dir": "./codex_tokens",
+  "port": 9800,
+  "proxy": "",
+  "health_interval": 300,
+  "max_retries": 3
+}

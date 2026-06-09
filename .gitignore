@@ -1,0 +1,5 @@
+codex-token-pool
+codex_tokens/
+*.exe
+*.db
+.pool_state.json
